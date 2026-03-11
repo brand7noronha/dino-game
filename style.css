@@ -18,7 +18,24 @@ body {
 }
 
 .gameOver {
+    position: relative;
+    top: 60px;
+    font-size: 50px;
+    text-align: center;
+    font-family: sans-serif;
+    color: white;
     visibility: hidden;
+}
+
+.scoreCont {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: rgb(233, 28, 28);
+    border: 2px solid red;
+    padding: 10px;
 }
 
 .dino {
@@ -27,7 +44,7 @@ body {
     background-size: cover;
     width: 180px;
     height: 96px;
-    border: 1px solid red;
+    /* border: 1px solid red; */
     position: absolute;
     bottom: 0px;
     left: 12px;
@@ -39,7 +56,7 @@ body {
     background-size: cover;
     height: 80px;
     width: 160px;
-    border: 1px solid red;
+    /* border: 1px solid red; */
     position: absolute;
     bottom: 0;
     left: 45vw;
